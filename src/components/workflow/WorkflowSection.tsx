@@ -129,11 +129,11 @@ export function WorkflowSection() {
                 </span>
 
                 {/* Illustration */}
-                <div className="relative z-10 overflow-hidden rounded-xl border border-[#0b46c4]/15">
+                <div className="relative z-10 overflow-hidden rounded-xl border border-[#0b46c4]/15 bg-[#f3f5fa]">
                   <img
                     src={step.img}
                     alt={step.alt}
-                    className="h-[230px] w-full object-cover sm:h-[250px]"
+                    className="h-auto w-full object-contain"
                   />
                 </div>
 
