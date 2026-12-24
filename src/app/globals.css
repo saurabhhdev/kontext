@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f6f6f4;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #f8f9fc;
+  --bg-surface-warm: #f3f5fa;
+  --bg-surface-sage: #eef2f9;
+  --fg-primary: #0b1120;
+  --fg-secondary: #374151;
+  --fg-muted: #4b5563;
+  --fg-subtle: #6b7280;
+  --accent-primary: #0b46c4;
+  --accent-hover: #1658e0;
+  --accent-inner: #0939a3;
+  --accent-alt: #1254db;
+  --accent-deep: #062875;
+  --border-cobalt: #062875;
+  --border-cobalt-inner: #0939a3;
+  --border-cobalt-dark: #041b52;
+  --forest-green: #1e463a;
+  --font-sans: "Hanken Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+html,
+body {
+  overflow-x: clip;
+  background-color: var(--bg-canvas);
+  color: var(--fg-primary);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--fg-primary);
+  outline-offset: 2px;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+
+  html,
+  body {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
