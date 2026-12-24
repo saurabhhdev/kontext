@@ -1,0 +1,23 @@
+<svg width="400" height="260" viewBox="0 0 400 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step 1: Paste public share link illustration">
+  <rect width="400" height="260" rx="14" fill="#F3F5FA"/>
+  <text x="20" y="34" fill="#0b1120" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Paste Conversation Link</text>
+  <rect x="268" y="16" width="112" height="32" rx="8" fill="#FFFFFF" stroke="#0b46c4" stroke-width="1.2"/>
+  <text x="324" y="36" text-anchor="middle" fill="#0b1120" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Preview Chat (3)</text>
+
+  <rect x="20" y="64" width="360" height="42" rx="12" fill="#FFFFFF" stroke="#0b46c4" stroke-width="2"/>
+  <circle cx="38" cy="85" r="6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="54" y="89" fill="#374151" font-family="system-ui, sans-serif" font-size="11">https://chatgpt.com/share/6aaf6956-af60-83ee...</text>
+
+  <rect x="20" y="118" width="360" height="40" rx="12" fill="#070b14" stroke="#0b46c4" stroke-width="1.5"/>
+  <text x="200" y="142" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Import Conversation</text>
+
+  <text x="20" y="178" fill="#6b7280" font-family="system-ui, sans-serif" font-size="10">Supports: <tspan fill="#0b1120" font-weight="600">ChatGPT • Claude</tspan> • Public Share Links</text>
+
+  <rect x="20" y="194" width="360" height="48" rx="10" fill="#E3F5EC" stroke="#1E463A" stroke-opacity="0.35"/>
+  <circle cx="38" cy="218" r="8" stroke="#1E463A" stroke-width="1.5"/>
+  <path d="M34.5 218L37 220.5L42 215.5" stroke="#1E463A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="214" fill="#1E463A" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Import Successful: Architecture Notes</text>
+  <text x="54" y="230" fill="#1E463A" font-family="system-ui, sans-serif" font-size="10">(3 messages extracted)</text>
+  <rect x="304" y="206" width="64" height="24" rx="6" fill="#C7EBDA"/>
+  <text x="336" y="222" text-anchor="middle" fill="#1E463A" font-family="monospace" font-size="10" font-weight="700">CHATGPT</text>
+</svg>

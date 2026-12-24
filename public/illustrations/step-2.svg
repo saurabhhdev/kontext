@@ -1,0 +1,15 @@
+<svg width="400" height="260" viewBox="0 0 400 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step 2: Generate structured context illustration">
+  <rect width="400" height="260" rx="14" fill="#F3F5FA"/>
+  <rect x="20" y="34" width="360" height="106" rx="16" fill="#070b14" stroke="#0b46c4" stroke-width="2"/>
+  <path d="M126 68L129 75L136 78L129 81L126 88L123 81L116 78L123 75L126 68Z" stroke="#6b93f8" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="212" y="83" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Generate Context</text>
+  <text x="200" y="109" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11.5">Create a clean, structured context from</text>
+  <text x="200" y="124" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11.5">this conversation</text>
+
+  <rect x="20" y="160" width="360" height="66" rx="12" fill="#E3F5EC" stroke="#1E463A" stroke-opacity="0.35"/>
+  <text x="34" y="188" fill="#1E463A" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Context Generated Successfully!</text>
+  <text x="34" y="209" fill="#1E463A" font-family="system-ui, sans-serif" font-size="12">Ready to export below.</text>
+  <rect x="292" y="176" width="74" height="34" rx="8" fill="#C7EBDA"/>
+  <text x="329" y="191" text-anchor="middle" fill="#1E463A" font-family="monospace" font-size="9.5" font-weight="700">SCHEMA</text>
+  <text x="329" y="204" text-anchor="middle" fill="#1E463A" font-family="monospace" font-size="9.5" font-weight="700">VALIDATED</text>
+</svg>
